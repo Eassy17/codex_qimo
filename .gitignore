@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+python310/
+.zongti_packages*/
+chromedriver.exe
+qimo-login-copy-*/
